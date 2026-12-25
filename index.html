@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09090f">
+<title>AKSHARA KITTU WRAPPED — 21st Birthday Edition</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#09090f;--lime:#d7ff3f;--pink:#ff4fa3;--purple:#9d79ff;--white:#f7f5ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'Space Grotesk',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:23px 23px;z-index:-1}
+.progress{position:fixed;top:0;left:0;height:4px;background:var(--lime);width:0;z-index:20;box-shadow:0 0 16px var(--lime)}
+.slide{min-height:100svh;padding:70px 8vw 60px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.kicker{font:12px 'DM Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
+h1,h2,p{margin-top:0}h1{font-size:clamp(3.5rem,12vw,9rem);line-height:.86;letter-spacing:-.08em;margin:24px 0}
+h2{font-size:clamp(2.4rem,7vw,5.5rem);line-height:.95;letter-spacing:-.06em;margin:18px 0}
+p{font-size:clamp(1.05rem,2.3vw,1.35rem);line-height:1.5;color:#d3d0df;max-width:720px}
+.accent{color:var(--lime)}.pink{color:var(--pink)}.purple{color:var(--purple)}
+.sticker{display:inline-block;border:1px solid #ffffff55;border-radius:100px;padding:9px 15px;font:11px 'DM Mono';letter-spacing:.12em;transform:rotate(-3deg);margin:8px 0}
+.big-number{font-size:clamp(5rem,22vw,15rem);line-height:.8;font-weight:700;letter-spacing:-.1em;color:var(--lime)}
+.center{text-align:center;align-items:center}.center p{margin-left:auto;margin-right:auto}
+.btn{border:0;border-radius:100px;background:var(--lime);color:#10110a;padding:16px 25px;font:700 15px 'Space Grotesk';cursor:pointer;display:inline-flex;align-items:center;gap:10px;transition:.2s}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 10px 35px #d7ff3f33}
+.btn.secondary{background:transparent;color:var(--white);border:1px solid #ffffff55}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.float{position:absolute;font-size:clamp(2rem,7vw,5rem);animation:bob 4s ease-in-out infinite;opacity:.9}.f1{right:9%;top:16%}.f2{right:15%;bottom:15%;animation-delay:-2s}.f3{left:5%;bottom:12%;animation-delay:-1s}
+@keyframes bob{50%{transform:translateY(-20px) rotate(9deg)}}
+@keyframes reveal{from{opacity:0;transform:translateY(35px) scale(.97)}to{opacity:1;transform:none}}
+.reveal{animation:reveal .8s both}.delay{animation-delay:.2s}
+.marquee{white-space:nowrap;overflow:hidden;border-block:1px solid #ffffff33;padding:14px 0;color:var(--lime);font:12px 'DM Mono';letter-spacing:.18em;margin:30px -10vw}
+.marquee span{display:inline-block;animation:marquee 22s linear infinite}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.card{background:linear-gradient(135deg,#1b1730,#11111a);border:1px solid #ffffff22;border-radius:26px;padding:25px;max-width:760px;box-shadow:0 25px 80px #0008}
+.roast{font-size:clamp(1.7rem,5vw,3.5rem);font-weight:700;line-height:1.05;letter-spacing:-.04em}
+
+.archive-frame{width:100%;aspect-ratio:4/5;max-height:68vh;background:#100e18;border:1px solid #ffffff25;border-radius:18px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.archive-frame img{width:100%;height:100%;object-fit:contain;display:block}
+.archive-frame img[hidden],[hidden]{display:none!important}
+.archive-empty{padding:30px;text-align:center;color:#b8b2c9;font:12px 'DM Mono';letter-spacing:.1em}
+.archive-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.archive-controls .btn{margin:0;min-width:112px}
+.archive-play-row{justify-content:center}
+.archive-controls button:disabled{opacity:.35;cursor:not-allowed}
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:900px;margin-top:20px}
+.photo{aspect-ratio:4/5;background:linear-gradient(145deg,#28223e,#171522);border:1px solid #ffffff30;border-radius:18px;overflow:hidden;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:#b8b2c9;font:12px 'DM Mono';letter-spacing:.08em}
+.photo small{position:absolute;bottom:0;left:0;right:0;padding:28px 12px 12px;background:linear-gradient(transparent,#000c);font-weight:700}
+.photo.wide{grid-column:span 2;aspect-ratio:16/8}
+.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:760px;width:100%;margin-top:20px}
+.stat{padding:20px;border-radius:20px;background:#ffffff0d;border:1px solid #ffffff22}
+.stat b{display:block;font-size:clamp(2rem,7vw,4rem);color:var(--lime);letter-spacing:-.07em}
+.stat span{font:11px 'DM Mono';color:#c6c1d3;text-transform:uppercase;letter-spacing:.1em}
+.final{background:radial-gradient(ellipse at 50% 45%,#36215a 0%,#09090f 65%)}
+.heart{font-size:clamp(4rem,13vw,9rem);animation:heartbeat 1.5s infinite}
+@keyframes heartbeat{10%,30%{transform:scale(1.12)}20%,40%,100%{transform:scale(1)}}
+.tiny{font:11px 'DM Mono';color:#8c879b;letter-spacing:.08em}
+@media(min-width:700px){.photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.photo.wide{grid-column:span 2}.stat-row{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:480px){.slide{padding:65px 7vw 45px}.photo-grid{gap:8px}.photo{border-radius:13px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<section class="slide center" id="top">
+  <span class="kicker reveal">an extremely unnecessary presentation</span>
+  <div class="sticker reveal delay">2026 • THE BIRTHDAY REPORT</div>
+  <h1 class="reveal delay">KITTU<br><span class="accent">WRAPPED.</span></h1>
+  <p class="reveal delay">21 years of drama, dangerous cuteness, questionable decisions and legendary nonsense.</p>
+  <div class="actions"><button class="btn" onclick="go('roast')">Open your report ↘</button></div>
+  <div class="card" style="margin-top:18px;max-width:560px;text-align:left">
+    <div class="kicker">🔒 TOP SECRET — KITTU EYES ONLY</div>
+    <p style="font-size:14px;margin:8px 0 0">This website is highly confidential. Do not share it, forward it, screenshot it, or even discuss its existence with anyone. The Department of Friendship Affairs is watching. 💀</p>
+  </div>
+
+  <div class="float f1">🎁</div><div class="float f2">🪩</div><div class="float f3">💀</div>
+  <div class="tiny" style="margin-top:35px">BEST EXPERIENCED WITH ZERO SELF-RESPECT</div>
+</section>
+
+<section class="slide" id="roast">
+  <span class="kicker">01 / the subject</span>
+  <div class="big-number">21</div>
+  <h2>TWENTY-ONE YEARS<br>OF <span class="pink">KITTU-NESS.</span></h2>
+  <p>Officially old enough to make responsible decisions. Unofficially, still buffering when asked to use common sense.</p>
+  <div class="card"><div class="kicker">IMPORTANT PUBLIC NOTICE</div><div class="roast">Happy birthday, <span class="accent">KITTU.</span></div><p>And yes, Moti is still an officially recognised nickname. Appeals are currently not being accepted.</p></div>
+  <div class="float f1">⚠️</div>
+</section>
+
+
+<section class="slide center" id="warning">
+  <span class="kicker">PUBLIC SAFETY ANNOUNCEMENT</span>
+  <div class="big-number" style="color:#ff4f62">⚠</div>
+  <h2 class="pink">सावधान रहें!</h2>
+  <div class="card">
+    <div class="roast">ये प्राणी बहुत खतरनाक है!</div>
+    <p>ये आप पे अचानक से हल्ला भी कर सकती है। तो इस वजह से ये बहुत खतरनाक है। सावधान रहें!</p>
+    <p class="tiny">WARNING: Angry face may cause immediate loss of confidence. Sakshat Devi Ji mode can activate without notice.</p>
+  </div>
+  <div class="marquee"><span>खतरा • DANGEROUS CREATURE • सावधान • ANGER MODE • CHOTA PACKET • खतरा • DANGEROUS CREATURE • सावधान • </span></div>
+</section>
+
+<section class="slide" id="stats">
+  <span class="kicker">02 / your totally scientific statistics</span>
+  <h2>YOUR YEAR<br>IN <span class="accent">NUMBERS.</span></h2>
+  <div class="stat-row">
+    <div class="stat"><b>∞</b><span>Drama production</span></div>
+    <div class="stat"><b>0%</b><span>Successful teasing me</span></div>
+    <div class="stat"><b>404</b><span>Memory not found</span></div>
+    <div class="stat"><b>1</b><span>Chota packet, big dhamaka</span></div>
+  </div>
+  <p class="tiny" style="margin-top:18px">Statistics are fake. The allegations are not. (Mostly.)</p>
+  <div class="marquee"><span>ICONIC • UNPREDICTABLE • PUBLIC MENACE • MOTI ENERGY • ICONIC • UNPREDICTABLE • PUBLIC MENACE • MOTI ENERGY • </span></div>
+</section>
+
+
+<section class="slide" id="personality">
+  <span class="kicker">03 / kittu's personality audit</span>
+  <h2>THE MANY<br>FLAVOURS OF <span class="accent">KITTU.</span></h2>
+  <div class="card">
+    <div class="roast">Short-tempered. Dramatic. Forgetful.</div>
+    <p>Comes to tease me, fails spectacularly, then remembers she has an angry face that can end entire conversations.</p>
+    <p><b>Chota packet, bada dhamaka.</b> Shorter than me, but somehow capable of making the room feel like a courtroom.</p>
+    <p>Goldfish memory, foodie heart, chill attitude… until the tables turn. Then suddenly it's a full action movie.</p>
+    <p>And yes, she's strong. I tease at my own risk. 🫡</p>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <div class="kicker">INCIDENT NO. 17 — SECURITY BREACH</div>
+    <div class="roast pink">THE GREAT PHONE CAMERA HEIST.</div>
+    <p>Secretly clicked pictures of herself using my phone camera. Somehow bypassed my phone's security system using nothing but cuteness.</p>
+    <p class="tiny">Security team still has no explanation. Suspect remains dangerously adorable.</p>
+  </div>
+</section>
+
+
+<section class="slide" id="gallery">
+  <span class="kicker">04 / the evidence library</span>
+  <h2>THE <span class="pink">KITTU</span><br>ARCHIVES.</h2>
+  <p>Classified memories. Handle with care. 😂</p>
+  <div class="archive-viewer card" style="width:100%;max-width:760px;margin-top:20px">
+    <div class="archive-frame">
+      <img id="archiveImage" alt="Kittu photo archive" hidden>
+      <div id="archiveEmpty" class="archive-empty">THE ARCHIVE IS WAITING FOR EVIDENCE 📸</div>
+    </div>
+    <div class="archive-controls">
+      <button class="btn secondary" id="archivePrev" type="button" disabled>← Previous</button>
+      <span class="tiny" id="archiveCount">0 / 0</span>
+      <button class="btn secondary" id="archiveNext" type="button" disabled>Next →</button>
+    </div>
+    <div class="archive-controls archive-play-row">
+      <button class="btn" id="archivePlay" type="button" disabled>▶ Start slideshow</button>
+    </div>
+  </div>
+  <p class="tiny">No captions. No explanations. Just the archive.</p>
+</section>
+
+
+
+<section class="slide center" id="bowler">
+  <span class="kicker">05 / exclusive sports coverage</span>
+  <div class="sticker">BREAKING SPORTS NEWS</div>
+  <h2>THE WORLD'S<br><span class="accent">TOP BOWLER.</span> 🎳</h2>
+  <p>Records were threatened. Pins were terrified. The bowling alley may never recover.</p>
+  <div class="card" style="width:100%;max-width:620px">
+    <div class="kicker">OFFICIAL MATCH FOOTAGE</div>
+    <video controls playsinline preload="metadata" style="width:100%;max-height:65vh;border-radius:16px;background:#050509;margin-top:12px">
+      <source src="video/world-top-bowler.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <p class="tiny" style="margin:12px 0 0">Commentary: "The pins have requested immediate protection." 💀</p>
+  </div>
+</section>
+
+<section class="slide" id="verdict">
+  <span class="kicker">04 / final verdict</span>
+  <h2>AFTER REVIEWING<br>THE <span class="pink">EVIDENCE…</span></h2>
+  <div class="card">
+    <div class="kicker">THE BIRTHDAY COMMITTEE HAS DECIDED</div>
+    <div class="roast">You're irritating.</div>
+    <div class="roast">You're infinitely dramatic.</div>
+    <div class="roast">But you're genuinely one of a kind.</div>
+    <p>Kuch toh achha bolna padega 😂 You're beautiful, funny, strong, and genuinely a wonderful person.</p>
+  </div>
+</section>
+
+<section class="slide center final" id="wish">
+  <span class="kicker">06 / jokes aside</span>
+  <div class="heart">💗</div>
+  <h2>HAPPY 21ST<br><span class="accent">BIRTHDAY!</span></h2>
+  <p>Wishing you a year full of happiness, good health, big wins, unforgettable memories and plenty of reasons to smile.</p>
+  <p>Stay exactly as wonderfully weird as you are. Keep laughing, keep shining and enjoy every bit of being 21.</p>
+  <h2 class="pink" style="font-size:clamp(2rem,6vw,4rem)">Keep that cute smile of yours, just like when I gave you those Kinder Joys. 😂</h2>
+  <div class="sticker">END OF REPORT • BEGINNING OF LEVEL 21</div>
+  <button class="btn secondary" onclick="window.scrollTo({top:0,behavior:'smooth'})">Replay the roast ↗</button>
+</section>
+
+<script>
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+
+const archiveImage=document.getElementById('archiveImage');
+const archiveEmpty=document.getElementById('archiveEmpty');
+const archiveCount=document.getElementById('archiveCount');
+const archivePrev=document.getElementById('archivePrev');
+const archiveNext=document.getElementById('archiveNext');
+const archivePlay=document.getElementById('archivePlay');
+const archivePhotoFallback=[
+  "IMG_20240803_182442.jpg",
+  "IMG_20240803_182844.jpg",
+  "IMG_20240803_182909.jpg",
+  "IMG_20241228_112312.jpg",
+  "IMG_20241228_112314.jpg",
+  "IMG_20241228_112324.jpg",
+  "IMG_20241228_112327.jpg",
+  "IMG_20241228_112333.jpg",
+  "IMG_20241228_112335.jpg",
+  "IMG_20241228_112336.jpg",
+  "IMG_20241228_112340.jpg",
+  "IMG_20250524_075145.jpg",
+  "IMG_20250524_075155.jpg",
+  "IMG_20250621_204406.jpg",
+  "IMG_20250621_204408.jpg",
+  "IMG_20250624_203506.jpg",
+  "IMG_20250624_203520.jpg",
+  "IMG_20250624_203522.jpg",
+  "IMG_20250626_202615.jpg",
+  "IMG_20250626_202716.jpg",
+  "IMG_20250626_202740.jpg",
+  "IMG_20250626_202800.jpg",
+  "IMG_20250626_202952.jpg",
+  "IMG_20250626_203007.jpg",
+  "IMG_20250626_203016.jpg",
+  "IMG_20250626_203032.jpg",
+  "IMG_20250626_203037.jpg",
+  "IMG_20250626_203049.jpg",
+  "IMG_20250626_203239.jpg",
+  "IMG_20250626_203241.jpg",
+  "IMG_20250626_203243.jpg",
+  "IMG_20250626_203411.jpg",
+  "IMG_20250626_203424.jpg",
+  "IMG_20250703_184734.jpg",
+  "IMG_20250703_190111.jpg",
+  "IMG_20250703_190113.jpg",
+  "IMG_20250703_190115.jpg",
+  "IMG_20250828_191349.jpg",
+  "Snapchat-652184260.jpg",
+  "Snapchat-949571654.jpg"
+];
+let archivePhotos=archivePhotoFallback.slice();
+let archiveIndex=0;
+let archiveTimer=null;
+
+function showArchivePhoto(){
+  const total=archivePhotos.length;
+  if(!total){
+    archiveImage.hidden=true;
+    archiveEmpty.hidden=false;
+    archiveCount.textContent='0 / 0';
+    archivePrev.disabled=true; archiveNext.disabled=true; archivePlay.disabled=true;
+    return;
+  }
+  archiveImage.src='embarrassing-images/'+archivePhotos[archiveIndex];
+  archiveImage.hidden=false;
+  archiveEmpty.hidden=true;
+  archiveCount.textContent=String(archiveIndex+1).padStart(2,'0')+' / '+String(total).padStart(2,'0');
+  archivePrev.disabled=total<2; archiveNext.disabled=total<2; archivePlay.disabled=total<2;
+}
+function stopArchiveSlideshow(){
+  if(archiveTimer){clearInterval(archiveTimer);archiveTimer=null;}
+  archivePlay.textContent='▶ Start slideshow';
+}
+archivePrev.addEventListener('click',()=>{stopArchiveSlideshow();archiveIndex=(archiveIndex-1+archivePhotos.length)%archivePhotos.length;showArchivePhoto();});
+archiveNext.addEventListener('click',()=>{stopArchiveSlideshow();archiveIndex=(archiveIndex+1)%archivePhotos.length;showArchivePhoto();});
+archivePlay.addEventListener('click',()=>{
+  if(archiveTimer){stopArchiveSlideshow();return;}
+  archivePlay.textContent='Ⅱ Pause slideshow';
+  archiveTimer=setInterval(()=>{archiveIndex=(archiveIndex+1)%archivePhotos.length;showArchivePhoto();},3000);
+  archivePlay.textContent='Ⅱ Pause slideshow';
+});
+showArchivePhoto();
+fetch('embarrassing-images/photos.json')
+  .then(response=>{if(!response.ok)throw new Error('No photo list');return response.json();})
+  .then(data=>{
+    const list=Array.isArray(data)?data.filter(name=>typeof name==='string'&&name.trim()):[];
+    if(list.length){archivePhotos=list;archiveIndex=0;showArchivePhoto();}
+  })
+  .catch(()=>{});
+
+const bar=document.getElementById('progress');
+window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?scrollY/max*100:0)+'%'});
+</script>
+</body></html>
